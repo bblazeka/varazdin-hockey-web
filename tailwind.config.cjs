@@ -45,8 +45,9 @@ module.exports = {
         },
       },
       fontFamily: {
-        serif: ['Inter', 'system-ui', 'sans-serif'],
-        sans: ['Inter', 'system-ui', 'sans-serif'],
+        display: ['Barlow Condensed', 'Arial Narrow', 'sans-serif'],
+        serif: ['Barlow Condensed', 'Arial Narrow', 'sans-serif'],
+        sans: ['Manrope', 'system-ui', 'sans-serif'],
       },
     },
   },
