@@ -89,7 +89,7 @@ const sponsors = [
       </div>
       <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
         {latestNews.map((news) => (
-          <a href={`/news/${news.slug}`} class="group block bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow">
+          <a href={`/news/${news.id}`} class="group block bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow">
             {news.data.image && <div class="aspect-video bg-gray-200 overflow-hidden">
               <img
                 src={news.data.image.url}

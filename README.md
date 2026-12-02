@@ -13,6 +13,8 @@ This is a static website built with [Astro](https://astro.build/), a modern web 
 - **Tailwind CSS** - Utility-first styling (if applicable)
 
 ### Deployment
+Astro 7.4.7 requires Node.js 22.23.4 or newer. Configure the Cloudflare Pages build environment to use a supported Node version before deploying.
+
 The site is automatically deployed to Cloudflare Pages on every push to the main branch, providing:
 - Global edge network distribution
 - Automatic HTTPS

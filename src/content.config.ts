@@ -1,7 +1,8 @@
 import { defineCollection, z } from 'astro:content';
+import { glob } from 'astro/loaders';
 
 const eventsCollection = defineCollection({
-  type: 'content',
+  loader: glob({ pattern: '**/*.md', base: './src/content/events' }),
   schema: z.object({
     title: z.string(),
     date: z.date(),
@@ -18,7 +19,7 @@ const eventsCollection = defineCollection({
 });
 
 const newsCollection = defineCollection({
-  type: 'content',
+  loader: glob({ pattern: '**/*.md', base: './src/content/news' }),
   schema: z.object({
     title: z.string(),
     slug: z.string().optional(),
@@ -35,14 +36,14 @@ const newsCollection = defineCollection({
 });
 
 const siteInfoCollection = defineCollection({
-  type: 'content',
+  loader: glob({ pattern: '**/*.md', base: './src/content/siteInfo' }),
   schema: z.object({
     title: z.string(),
   }),
 });
 
 const gamesCollection = defineCollection({
-  type: 'content',
+  loader: glob({ pattern: '**/*.md', base: './src/content/games' }),
   schema: z.object({
     title: z.string(),
     homeTeam: z.string(),
