@@ -27,7 +27,7 @@ const newsCollection = defineCollection({
     description: z.string(),
     author: z.string().default("IHK Varazdin"),
     image: z.object({
-      url: z.string().startsWith('/uploads/news/'),
+      url: z.string().startsWith('/uploads/'),
       alt: z.string()
     }).optional(),
     tags: z.array(z.string()).default(["general"]),

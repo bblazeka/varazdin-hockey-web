@@ -1,13 +1,12 @@
 ---
 title: "Turnir Ledeni Pak 2026"
-date: 2026-01-11
-endDate: 2026-01-11
-time: "18:00"
-location: "Ice Wonderland Ledeni Park Varaždin"
-image: "/uploads/events/ledeni-pak-2026.jpeg"
-summary: "Tradicionalni turnir Ledeni pak."
+pubDate: 2026-01-11
+description: "IHK Varaždin osvojio je drugo mjesto na turniru Ledeni Pak 2026."
+author: "IHK Varaždin"
+image:
+  url: "/uploads/events/ledeni-pak-2026.jpeg"
+  alt: "Turnir Ledeni Pak 2026"
 tags: ["turnir", "ledeni pak", "varaždin"]
-registrationRequired: false
 draft: false
 ---
 
@@ -29,7 +28,5 @@ IHK Varaždin je nastupio s dvije ekipe:
 - **Bijela ekipa**: Dilber, Savić, Haslinger, Nikšić, Zorman, Nevžala
 
 Hvala svim sponzorima, partnerima i prijateljima Kluba - Grad Varaždin, Zajednica sportskih udruga Varaždin, Ice Wonderland, Pan, Glaž, Marlex, Tvornica Leda, Schwabos, Vina Behin, Caffe bar Gloria, Pokos, Sportska 5ica. 💪
-
----
 
 _Više fotografija s turnira možete pronaći na našem Instagram profilu. Fotografije: Dino Varošanec_

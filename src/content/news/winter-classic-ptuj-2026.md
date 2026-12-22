@@ -1,13 +1,12 @@
 ---
 title: "Winter Classic Ptuj"
-date: 2026-01-10
-endDate: 2026-01-10
-time: "10:00"
-location: "Ptuj"
-image: "/uploads/events/turnir-ptuj-najava-2026.jpg"
-summary: "Međunarodni turnir u Ptuju."
+pubDate: 2026-01-10
+description: "IHK Varaždin osvojio je četvrto mjesto na međunarodnom turniru u Ptuju."
+author: "IHK Varaždin"
+image:
+  url: "/uploads/events/turnir-ptuj-najava-2026.jpg"
+  alt: "Winter Classic Ptuj 2026"
 tags: ["turnir", "ptuj"]
-registrationRequired: false
 draft: false
 ---
 
