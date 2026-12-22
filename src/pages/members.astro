@@ -4,35 +4,39 @@ import PageHeader from "../components/Sections/PageHeader.astro";
 
 // List of club members
 const members = [
-  "Radovan Aralica",
-  "Petar Burazin",
-  "Branko Cindrić",
-  "Dario Dilber",
-  "Patrik Gradinščak",
-  "Tomica Kostric",
-  "Jura Nikšić",
-  "Jan Ožeg",
-  "Viktor Ožeg",
-  "Nikola Prpić",
-  "Matija Roki",
-  "Mladen Savić",
-  "Davor Strelec",
-  "Mario Šanjek",
-  "Željko Tomašić",
-  "Fran Zorman",
-  "Fran Pomper",
-  "Alen Pomper",
-  "Bruno Blažeka",
-  "Marko Stilnović",
-  "Nikola Stilinović",
-  "Neven Mlakar",
   "Dražen Turković",
-  "Ranko Haslinger",
-  "Petar Nevžala",
-  "Lovro Šeb",
-  "Luka Šimunović",
+  "Petar Burazin",
+  "Bruno Blažeka",
   "Tomislav Turk",
+  "Davor Strelec",
+  "Tomica Kostric",
+  "Radovan Aralica",
+  "Viktor Ožeg",
+  "Fran Zorman",
+  "Matija Roki",
+  "Marko Stilinović",
+  "Jura Nikšić",
+  "Mario Šanjek",
+  "Nikola Prpić",
+  "Željko Tomašić",
+  "Dario Dilber",
+  "Branko Cindrić",
+  "Jan Ožeg",
+  "Ranko Haslinger",
+  "Mladen Savić",
+  "Neven Mlakar",
+  "Luka Šimunović",
+  "Petar Nevžala",
+  "Marin Mrđen",
+  "Roman Morandini",
+  "Lovro Šeb",
   "Danijel Peti",
+  "Saša Zgrebec",
+  "Borna Večerić",
+  "Andriy Sheyka",
+  "Matija Videk",
+  "Patrick Galeski",
+  "Antonio Jerešić",
 ].sort((a, b) => {
   const lastNameA = a.split(' ').pop() || '';
   const lastNameB = b.split(' ').pop() || '';
@@ -76,10 +80,10 @@ const honoraryMembers = [
         <div class="bg-white rounded-lg shadow-md p-8">
           <h2 class="text-3xl font-bold mb-8 text-center">Članovi kluba</h2>
 
-          <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3">
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-8">
             {members.map((member) => (
-              <div class="p-3 border border-gray-200 rounded-md hover:border-primary-500 hover:shadow-sm transition-all">
-                <p class="text-sm font-medium text-gray-800">{member}</p>
+              <div class="py-3 border-b border-gray-200 last:border-b-0 hover:text-primary-600 transition-colors">
+                <p class="font-medium text-gray-800">{member}</p>
               </div>
             ))}
           </div>
